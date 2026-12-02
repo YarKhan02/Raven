@@ -17,6 +17,18 @@ Cloud environments move fast. Security visibility rarely keeps up.
 
 ---
 
+> [!NOTE]
+> **🎓 Bachelor's Final Year Project (Thesis)** — FAST School of Computing,
+> National University of Computer and Emerging Sciences (FAST-NUCES), Karachi · Spring 2026
+>
+> **📄 [Read the Final Project Report (PDF, 41 pages)](documentations/FYPFinalReport.pdf)**
+>
+> **Supervisor:** Mr. Shoaib Raza (Lecturer, Department of Cyber Security)
+> 
+> **Team:** Wali Yar Khan (22K-4734) · Amna Emaan Khan (22K-4773) · Hania Fahim (22K-4687)
+> 
+> **My role:** <one line, e.g. "Backend core engine, AWS enumeration and privilege-escalation analysis">
+
 ## The problem
 
 Most organizations running on AWS have a reasonable picture of what they've deployed — but a much hazier picture of what's actually exposed. IAM roles accumulate. Misconfigured resources go unnoticed. Privilege escalation paths exist that are genuinely difficult to trace without the right tooling.
@@ -207,5 +219,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 ---
 
 <div align="center">
-Built by <a href="https://yarkhan02.github.io">Wali Yar Khan</a>
+Built by <a href="https://yarkhan02.github.io">Wali Yar Khan</a>, Amna Emaan Khan and Hania Fahim
+<br>
+Final Year Project · FAST-NUCES Karachi · Supervised by Mr. Shoaib Raza
 </div>
