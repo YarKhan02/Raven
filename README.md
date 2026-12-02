@@ -27,7 +27,8 @@ Cloud environments move fast. Security visibility rarely keeps up.
 > 
 > **Team:** Wali Yar Khan (22K-4734) · Amna Emaan Khan (22K-4773) · Hania Fahim (22K-4687)
 > 
-> **My role:** <one line, e.g. "Backend core engine, AWS enumeration and privilege-escalation analysis">
+> **My role:** Backend core engine, AWS enumeration and privilege-escalation analysis
+
 
 ## The problem
 
